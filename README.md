@@ -16,6 +16,7 @@ My final-year research on ML-based compiler optimisation was accepted at IRC, Go
 | [NSE Market Data Pipeline](https://github.com/namanrajyagor/nse-market-data-pipeline) | Automated, idempotent daily pipeline for 50 NSE stocks with **23 data-quality tests** that caught **4 real source errors**. | Python, PostgreSQL, dbt, Airflow, Streamlit |
 | [E-commerce Product Analytics](https://github.com/namanrajyagor/ecommerce-product-analytics) | Funnel, retention and A/B test analysis on **4.3M GA4 events**; found duplicate purchases inflating revenue by **6.3%**. | BigQuery SQL, Looker Studio, Python |
 | [Loan Default Risk & Portfolio Analysis](https://github.com/namanrajyagor/loan-default-risk-analysis) | **1.32M loans**: found under-priced risk grades and built a model-based policy worth **~$15.6M** in economic profit. | Python, PostgreSQL, XGBoost, SHAP, Power BI, Excel |
+| [Supply Chain Delivery Analytics](https://github.com/namanrajyagor/supply-chain-delivery-analytics) · [live dashboards](https://public.tableau.com/app/profile/naman.rajyagor/viz/SupplyChainDeliveryPerformance_17962030514680/Overview) | Found why **57% of orders arrive late**: delivery promises per shipping mode, not region or product. An interactive what-if shows honest promises cut lateness to **30%**. 4 Tableau dashboards. | Python, Tableau |
 
 ---
 
@@ -23,7 +24,7 @@ My final-year research on ML-based compiler optimisation was accepted at IRC, Go
 
 **Languages:** SQL (PostgreSQL, BigQuery), Python (pandas, scikit-learn, XGBoost, SciPy, statsmodels)
 **Data engineering:** Apache Airflow, dbt, ELT pipelines, data-quality testing, star-schema modelling
-**BI:** Power BI (DAX, Power Query), Looker Studio, Streamlit, Excel
+**BI:** Power BI (DAX, Power Query), Tableau, Looker Studio, Streamlit, Excel
 **Analytics:** funnels and cohorts, A/B testing, KPI design, classification models, SHAP
 
 ---
